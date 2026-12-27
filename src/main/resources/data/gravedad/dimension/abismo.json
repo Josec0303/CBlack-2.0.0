@@ -1,0 +1,22 @@
+{
+ "type": "gravedad:abismo",
+ "generator": {
+  "type": "minecraft:flat",
+  "settings": {
+   "biome": "gravedad:abismo",
+   "features": true,
+   "lakes": false,
+   "layers": [
+    {
+     "block": "minecraft:bedrock",
+     "height": 1
+    },
+    {
+     "block": "gravedad:piedra_gravitatoria",
+     "height": 63
+    }
+   ],
+   "structure_overrides": []
+  }
+ }
+}
